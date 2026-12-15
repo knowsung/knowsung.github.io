@@ -160,6 +160,15 @@ footer{border-top:1px solid var(--line);padding:48px 0 56px;color:var(--ink3);fo
 .c-books li b{color:var(--ink2);font-weight:600}
 .c-books li a b{color:var(--red)}
 .c-books li a:hover b{text-decoration:underline}
+.c-covers{display:grid;grid-template-columns:repeat(5,1fr);gap:18px 14px}
+.c-covers a{display:block}
+.c-covers img{width:100%;height:auto;aspect-ratio:3/4.1;object-fit:cover;border-radius:6px;border:1px solid var(--line);box-shadow:0 4px 12px rgba(0,0,0,.10);transition:.25s}
+.c-covers a:hover img{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.16)}
+.c-covers b{display:block;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--ink2);line-height:1.4}
+.c-covers span{display:block;font-size:11.5px;color:var(--ink3);margin-top:2px}
+.c-books-etc{margin-top:14px;font-size:13px;color:var(--ink3)}
+@media(max-width:820px){.c-covers{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:420px){.c-covers{grid-template-columns:repeat(2,1fr)}}
 .c-books-more{display:inline-block;margin-top:14px;font-size:14px;font-weight:700;color:var(--red)}
 @media(max-width:820px){.consultant{grid-template-columns:1fr;gap:22px}.c-photo{position:static;max-width:300px}.c-books{columns:1}}
 
@@ -262,20 +271,19 @@ footer{border-top:1px solid var(--line);padding:48px 0 56px;color:var(--ink3);fo
           </div>
           <div class="c-block">
             <div class="k">저서</div>
-            <ul class="c-books">
-              <li><a href="https://www.yes24.com/product/goods/200730533" target="_blank" rel="noopener"><b>AI광고마케팅전문가 2027</b> ↗</a> (영진닷컴)</li>
-              <li><b>SNS광고마케터 2026</b> (영진닷컴)</li>
-              <li><b>생성형AI를 활용한 업무 자동화의 기술</b> (우리은행 사내교육용) – 2025</li>
-              <li><b>SNS광고마케터 2024</b> (영진닷컴)</li>
-              <li><b>검색광고마케터 2023</b> (영진닷컴)</li>
-              <li><b>리마케팅하라</b> (성안북스) – 2022</li>
-              <li><b>최강의 유튜브</b> (성안북스) – 2021</li>
-              <li><b>대치동 초등독서법</b> (일상과이상) – 2021</li>
-              <li><b>대치동 독서법</b> (일상과이상) – 2020</li>
-              <li><b>최강의 쇼핑몰 네이버 스마트스토어</b> (성안북스) – 2019</li>
-              <li><b>브랜드 미 : 나만의 정체성 만들기 프로젝트</b> (이가서) – 2019</li>
-              <li><b>나는 이기적으로 읽기로 했다</b> (일상과이상) – 2018</li>
-            </ul>
+            <div class="c-covers">
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/200730533.webp" alt="AI광고마케팅전문가 2027 표지" width="360" height="490"><b>AI광고마케팅전문가 2027</b><span>영진닷컴</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/169325674.webp" alt="검색광고마케터 2026 표지" width="360" height="490"><b>검색광고마케터 2026</b><span>영진닷컴</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/146651502.webp" alt="SNS광고마케터 2026 표지" width="360" height="490"><b>SNS광고마케터 2026</b><span>영진닷컴</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/115033490.webp" alt="리마케팅하라 표지" width="360" height="490"><b>리마케팅하라</b><span>성안북스 · 2022</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/93519622.webp" alt="최강의 유튜브 표지" width="360" height="490"><b>최강의 유튜브</b><span>성안북스 · 2021</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/102342802.webp" alt="대치동 초등독서법 표지" width="360" height="490"><b>대치동 초등독서법</b><span>일상과이상 · 2021</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/90088015.webp" alt="대치동 독서법 표지" width="360" height="490"><b>대치동 독서법</b><span>일상과이상 · 2020</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/78508843.webp" alt="최강의 쇼핑몰 네이버 스마트스토어 표지" width="360" height="490"><b>최강의 쇼핑몰 네이버 스마트스토어</b><span>성안북스 · 2019</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/68692709.webp" alt="브랜드 미 표지" width="360" height="490"><b>브랜드 미</b><span>이가서 · 2019</span></a>
+              <a href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener"><img loading="lazy" src="/assets/img/books/61120624.webp" alt="나는 이기적으로 읽기로 했다 표지" width="360" height="490"><b>나는 이기적으로 읽기로 했다</b><span>일상과이상 · 2018</span></a>
+            </div>
+            <p class="c-books-etc">그 외: 생성형AI를 활용한 업무 자동화의 기술 (우리은행 사내교육용, 2025) 등</p>
             <a class="c-books-more" href="https://www.yes24.com/product/author/goods/218579" target="_blank" rel="noopener">YES24에서 박노성 저서 전체 보기 ↗</a>
           </div>
         </div>

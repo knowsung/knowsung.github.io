@@ -67,6 +67,11 @@ section{padding:72px 0}
 .page-hero .eyebrow{display:inline-block;font-size:13px;font-weight:700;color:var(--red);border:1px solid rgba(206,17,38,.25);background:rgba(206,17,38,.05);border-radius:99px;padding:6px 16px;margin-bottom:20px}
 .page-hero h1{font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.18;letter-spacing:-.04em}
 .page-hero h1 .red{color:var(--red)}
+.page-hero .wrap:has(.ph-photo){display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.ph-photo{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.14)}
+.ph-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.ph-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 11px;font-size:13px;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.68))}
+@media(max-width:820px){.page-hero .wrap:has(.ph-photo){grid-template-columns:1fr;gap:26px}}
 .page-hero p{font-size:clamp(16px,2.2vw,18px);color:var(--ink2);margin-top:18px;max-width:640px}
 
 /* ===== Buttons ===== */
@@ -131,6 +136,20 @@ footer{border-top:1px solid var(--line);padding:48px 0 56px;color:var(--ink3);fo
   section{padding:56px 0}
   .page-hero{padding:52px 0 44px}
 }
+
+/* 광고 랜딩용: 전화번호·모바일 하단 바 (홈과 같다) */
+.menu a.sub{font-size:13px;color:var(--ink3)}
+.menu a.tel{font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.foot-info a{color:inherit;font-weight:600}
+.callbar{display:none}
+@media(max-width:820px){
+  .menu a.tel{text-align:center;border:1px solid var(--line);margin-top:6px}
+  body{padding-bottom:64px}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .callbar a{display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;font-size:15.5px;font-weight:700}
+  .callbar .cb-tel{background:var(--red);color:#fff}
+  .callbar .cb-kakao{background:#FEE500;color:#191919}
+}
 </style>
 </head>
 <body>
@@ -139,13 +158,14 @@ footer{border-top:1px solid var(--line);padding:48px 0 56px;color:var(--ink3);fo
   <div class="nav">
     <a href="/" class="logo"><img src="/assets/img/logo-circle.png" alt="셰익스컴퍼니 로고">셰익스컴퍼니</a>
     <nav class="menu" id="menu">
+      <a href="/커리큘럼/">교육 프로그램</a>
+      <a href="/#reviews">강의 후기</a>
+      <a href="/consultant/">강사 소개</a>
       <a href="/about/" class="on">회사소개</a>
-      <a href="/consultant/">컨설턴트소개</a>
-      <a href="/커리큘럼/">교육 커리큘럼</a>
-      <a href="https://app.shakes.co.kr/" target="_blank" rel="noopener">수강생 전용 공간</a>
-      <a href="https://app.shakes.co.kr/resources" target="_blank" rel="noopener">자료실</a>
-      <a href="https://shakes.ai.kr/" target="_blank" rel="noopener">셰익스 AI</a>
-      <a href="/교육문의/" class="cta">교육상담</a>
+      <a href="https://shakes.ai.kr/" target="_blank" rel="noopener">셰익스AI 도입 문의</a>
+      <a href="https://app.shakes.co.kr/" target="_blank" rel="noopener" class="sub">수강생</a>
+      <a href="tel:0507-1344-6422" class="tel" data-loc="header">☎ 0507-1344-6422</a>
+      <a href="/교육문의/" class="cta">교육 문의</a>
     </nav>
     <button class="burger" id="burger" aria-label="메뉴"><span></span><span></span><span></span></button>
   </div>
@@ -156,9 +176,12 @@ footer{border-top:1px solid var(--line);padding:48px 0 56px;color:var(--ink3);fo
   <!-- Page hero -->
   <section class="page-hero">
     <div class="wrap">
+      <div class="ph-text">
       <span class="eyebrow">About</span>
       <h1>마케팅의 답은<br><span class="red">사람</span>에 있습니다</h1>
       <p>셰익스컴퍼니는 셰익스피어의 창의력을 바탕으로 마케팅과 인문학의 해답을 제시하는 강연·교육·컨설팅 기업입니다. 화려한 기법보다 사람의 마음을 먼저 읽는 마케팅, 그 본질을 가르칩니다.</p>
+      </div>
+      <figure class="ph-photo"><img src="/assets/img/scenes/hlmando-group.webp" alt="HL만도 협력사 AI 교육 수료 단체 사진" width="1600" height="901"><figcaption>HL만도 협력사 · AI 교육</figcaption></figure>
     </div>
   </section>
 
@@ -261,22 +284,40 @@ footer{border-top:1px solid var(--line);padding:48px 0 56px;color:var(--ink3);fo
       <a href="/" class="logo"><img src="/assets/img/logo-circle.png" alt="셰익스컴퍼니 로고" style="width:30px;height:30px">셰익스컴퍼니</a>
       <nav class="foot-links">
         <a href="/about/">회사소개</a>
-        <a href="/consultant/">컨설턴트소개</a>
+        <a href="/consultant/">강사 소개</a>
         <a href="/마케팅-커리큘럼/">마케팅교육</a>
         <a href="/ai-커리큘럼/">생성형AI</a>
-        <a href="/교육문의/">교육상담</a>
+        <a href="https://app.shakes.co.kr/" target="_blank" rel="noopener">수강생 전용 공간</a>
+        <a href="https://app.shakes.co.kr/resources" target="_blank" rel="noopener">자료실</a>
+        <a href="/prompt/">프롬프트 업그레이더</a>
+        <a href="https://shakes.ai.kr/" target="_blank" rel="noopener">셰익스AI 도입 문의</a>
+        <a href="/교육문의/">교육 문의</a>
       </nav>
     </div>
     <div class="foot-info">
       <strong style="color:var(--ink2)">셰익스컴퍼니</strong><br>
       서울 송파구 충민로 66 (문정동, 가든파이브 라이프) 테크노관 T-6080<br>
       대표자 박노성 &nbsp;|&nbsp; 사업자등록번호 441-66-00323<br>
+      전화 <a href="tel:0507-1344-6422" data-loc="footer">0507-1344-6422</a><br>
       <span style="display:inline-block;margin-top:10px">© 2026 Shakes Company. All rights reserved.</span>
     </div>
   </div>
 </footer>
 
+<div class="callbar" role="navigation" aria-label="빠른 상담">
+  <a href="tel:0507-1344-6422" class="cb-tel" data-loc="callbar">전화 문의</a>
+  <a href="https://pf.kakao.com/_QcFxexb/chat" target="_blank" rel="noopener" class="cb-kakao" data-loc="callbar">카카오톡 상담</a>
+</div>
+
 <script>
+  // 전화·카카오톡·블로그 클릭을 GA4 이벤트로 보낸다 (구글 애즈 전환으로 가져다 쓴다)
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a'); if(!a||!window.gtag) return;
+    const loc=a.dataset.loc||'page';
+    if(a.href.startsWith('tel:')) gtag('event','phone_call_click',{link_location:loc});
+    else if(a.href.includes('blog.naver.com')) gtag('event','blog_review_click',{link_location:loc});
+    else if(a.href.includes('pf.kakao.com')) gtag('event','kakao_chat_click',{link_location:loc});
+  });
   const burger=document.getElementById('burger'), menu=document.getElementById('menu');
   burger.addEventListener('click',()=>menu.classList.toggle('open'));
   menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));

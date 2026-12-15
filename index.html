@@ -700,7 +700,9 @@
     .card .shots figure { position: relative; overflow: hidden; background: var(--bg2) }
     .card .shots img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; display: block; transition: transform .4s }
     .card:hover .shots img { transform: scale(1.04) }
-    .card .shots + .ico { position: relative; margin-top: -44px; width: 84px; height: 84px; border: 4px solid #fff; border-radius: 18px; background: #fff; box-shadow: 0 6px 16px rgba(0, 0, 0, .12) }
+    .card h3 { display: flex; align-items: center; gap: 10px }
+    .card .shots + h3 { margin-top: 18px }
+    .card h3 .h-ico { width: 30px; height: 30px; flex: none; border-radius: 8px; box-shadow: 0 2px 6px rgba(0, 0, 0, .14) }
     .callbar { display: none }
     @media(max-width:820px) {
       .card .shots figcaption { font-size: 11px }
@@ -723,8 +725,7 @@
       <nav class="menu" id="menu">
         <a href="/커리큘럼/">교육 프로그램</a>
         <a href="/#reviews">강의 후기</a>
-        <a href="/consultant/">강사 소개</a>
-        <a href="/about/">회사소개</a>
+        <a href="/about/">회사·강사 소개</a>
         <a href="https://shakes.ai.kr/" target="_blank" rel="noopener">셰익스AI 도입 문의</a>
         <a href="https://app.shakes.co.kr/" target="_blank" rel="noopener" class="sub">수강생</a>
         <a href="tel:0507-1344-6422" class="tel" data-loc="header">☎ 0507-1344-6422</a>
@@ -795,8 +796,7 @@
               <figure><img loading="lazy" src="/assets/img/scenes/mkt-sns-oneday.webp" alt="한국유통연구원 SNS 마케팅 원데이 클래스 강의 장면" width="1600" height="1200"><figcaption>한국유통연구원 · SNS 마케팅 원데이 클래스</figcaption></figure>
               <figure><img loading="lazy" src="/assets/img/scenes/mkt-jeonju.webp" alt="전주대학교 마케팅 교육 강의 장면" width="1600" height="1200"><figcaption>전주대학교 · 마케팅 교육</figcaption></figure>
             </div>
-            <div class="ico"><img src="/assets/img/card-marketing.webp" alt="마케팅 교육"></div>
-            <h3>마케팅 교육</h3>
+            <h3><img class="h-ico" src="/assets/img/ico-marketing.svg" alt="" width="30" height="30">마케팅 교육</h3>
             <div class="sub">마케팅 A to Z 완벽 마스터</div>
             <ul>
               <li>타겟 고객 분석</li>
@@ -812,8 +812,7 @@
               <figure><img loading="lazy" src="/assets/img/scenes/inha-wide.webp" alt="인하대학교 AI 활용 교육 강의 장면" width="1600" height="1200"><figcaption>인하대학교 · AI 활용 교육</figcaption></figure>
               <figure><img loading="lazy" src="/assets/img/scenes/ai-kpc-video.webp" alt="한국생산성본부 AI 활용 동영상 만들기 교육 강의 장면" width="1600" height="1200"><figcaption>한국생산성본부 · AI 활용 동영상 만들기</figcaption></figure>
             </div>
-            <div class="ico"><img src="/assets/img/card-ai.webp" alt="생성형AI 교육"></div>
-            <h3>생성형AI 교육</h3>
+            <h3><img class="h-ico" src="/assets/img/ico-ai.svg" alt="" width="30" height="30">생성형AI 교육</h3>
             <div class="sub">생성형AI 활용의 모든 것</div>
             <ul>
               <li>기초부터 고급 활용까지</li>
@@ -829,8 +828,7 @@
               <figure><img loading="lazy" src="/assets/img/scenes/press-sns-class.webp" alt="SNS 마케터 양성 과정에서 실습하는 수강생들" width="1600" height="1200"><figcaption>SNS 마케터 양성 과정</figcaption></figure>
               <figure><img loading="lazy" src="/assets/img/scenes/press-pyeongtaek.webp" alt="평택 기자단 교육을 마치고 수강생들과 함께" width="1600" height="1200"><figcaption>평택 · 기자단 교육</figcaption></figure>
             </div>
-            <div class="ico"><img src="/assets/img/card-supporters.webp" alt="서포터즈 기자단 교육"></div>
-            <h3>서포터즈 / 기자단 교육</h3>
+            <h3><img class="h-ico" src="/assets/img/ico-supporters.svg" alt="" width="30" height="30">서포터즈 / 기자단 교육</h3>
             <div class="sub">실전 경험 UP! 스펙 UP!</div>
             <ul>
               <li>콘텐츠 기획 / 제작 노하우</li>
@@ -846,8 +844,7 @@
               <figure><img loading="lazy" src="/assets/img/scenes/lead-hrd.webp" alt="제주인재개발원 인문학·리더십 교육을 마치고 수강생들과 함께" width="1600" height="1200"><figcaption>제주인재개발원 · 인문학·리더십 교육</figcaption></figure>
               <figure><img loading="lazy" src="/assets/img/scenes/hum-daedeok.webp" alt="인천인재개발원 커뮤니케이션 교육 강의 장면" width="1600" height="1200"><figcaption>인천인재개발원 · 커뮤니케이션 교육</figcaption></figure>
             </div>
-            <div class="ico"><img src="/assets/img/card-humanities.webp" alt="인문학 리더십 교육"></div>
-            <h3>인문학 / 리더십 / 커뮤니케이션</h3>
+            <h3><img class="h-ico" src="/assets/img/ico-humanities.svg" alt="" width="30" height="30">인문학 / 리더십 / 커뮤니케이션</h3>
             <div class="sub">진정한 리더로 거듭나라</div>
             <ul>
               <li>리더십 사례 완벽 정리</li>
@@ -936,8 +933,7 @@
         <a href="/" class="logo"><img src="/assets/img/logo-circle.png" alt="셰익스컴퍼니 로고"
             style="width:30px;height:30px">셰익스컴퍼니</a>
         <nav class="foot-links">
-          <a href="/about/">회사소개</a>
-          <a href="/consultant/">강사 소개</a>
+          <a href="/about/">회사·강사 소개</a>
           <a href="/마케팅-커리큘럼/">마케팅교육</a>
           <a href="/ai-커리큘럼/">생성형AI</a>
           <a href="https://app.shakes.co.kr/" target="_blank" rel="noopener">수강생 전용 공간</a>

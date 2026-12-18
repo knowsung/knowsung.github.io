@@ -681,7 +681,12 @@
     .trust .wrap { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; justify-content: center }
     .trust-label { font-size: 13px; font-weight: 700; color: var(--ink3); letter-spacing: .02em }
     .trust ul { list-style: none; display: flex; gap: 10px 26px; flex-wrap: wrap; justify-content: center }
-    .trust li { font-size: 17px; font-weight: 800; color: var(--ink2); letter-spacing: -.02em }
+    .trust ul { align-items: center; max-width: 640px }
+    .trust-label { flex-basis: 100%; text-align: center }
+    .trust li { font-size: 17px; font-weight: 800; color: var(--ink2); letter-spacing: -.02em; display: flex; align-items: center }
+    .trust li img { display: block; height: var(--h, 22px); width: auto }
+    .trust li img[src$=".png"] { mix-blend-mode: multiply }
+    @media (max-width: 640px) { .trust ul { gap: 14px 22px } .trust li img { height: calc(var(--h, 22px) * .85) } }
     .trust li.etc { font-weight: 500; color: var(--ink3); font-size: 15px; align-self: center }
     .review-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 32px }
     .review-note { text-align: center; font-size: 13.5px; color: var(--ink3); margin-top: 12px }
@@ -771,11 +776,16 @@
       <div class="wrap">
         <span class="trust-label">주요 출강 기관</span>
         <ul>
-          <li>삼성</li>
-          <li>SK</li>
-          <li>CJ</li>
-          <li>KB금융그룹</li>
-          <li>아모레퍼시픽</li>
+          <li><img src="/assets/img/clients/samsung.svg" alt="삼성" width="104" height="16" style="--h:16px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/hyundai.svg" alt="현대자동차" width="124" height="16" style="--h:16px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/sk.svg" alt="SK" width="43" height="34" style="--h:34px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/lg.svg" alt="LG" width="65" height="30" style="--h:30px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/cj.svg" alt="CJ" width="40" height="34" style="--h:34px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/kb.svg" alt="KB금융그룹" width="67" height="22" style="--h:22px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/amorepacific.svg" alt="아모레퍼시픽" width="130" height="13" style="--h:13px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/samyang.svg" alt="삼양식품" width="105" height="26" style="--h:26px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/kotra.png" alt="대한무역투자진흥공사(KOTRA)" width="76" height="20" style="--h:20px" loading="lazy"></li>
+          <li><img src="/assets/img/clients/kita.png" alt="한국무역협회(KITA)" width="74" height="24" style="--h:24px" loading="lazy"></li>
           <li class="etc">외 1,000여 곳</li>
         </ul>
       </div>
